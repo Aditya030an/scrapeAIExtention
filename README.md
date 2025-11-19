@@ -16,7 +16,7 @@ Original assignment PDF included: /mnt/data/Chrome_Extension_AI_Assessment (1) (
 cd backend
 npm install
 ```
-- Create `.env` based on `.env.example` and set `MONGODB_URI`. Optionally set `OPENAI_API_KEY` for embeddings and better answers.
+- Create `.env` and set `MONGODB_URI`. Optionally set `OPENAI_API_KEY` for embeddings and better answers.
 - Start server:
 ```bash
 npm run dev
